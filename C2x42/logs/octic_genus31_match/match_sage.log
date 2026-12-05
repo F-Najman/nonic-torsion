@@ -1,0 +1,34 @@
+TYPES_OF_THE_44 [((4,), 1), ((4, 4), 28), ((4, 5), 3), ((6,), 9), ((9,), 3)]
+QUARTIC_POINTS 126 orbit_sizes [18, 36, 36, 18, 18]
+OCTIC_PAIR_REPRESENTATIVES 23
+PAIR [2, 4, 1, 4, 27] octic_representative 56 automorphism_(i,j,u) (1, 2, 4)
+PAIR [2, 4, 1, 4, 28] octic_representative 57 automorphism_(i,j,u) (1, 2, 10)
+PAIR [2, 4, 1, 4, 113] octic_representative 57 automorphism_(i,j,u) (1, 2, 1)
+PAIR [2, 4, 2, 4, 13] octic_representative 97 automorphism_(i,j,u) (1, 2, 4)
+PAIR [2, 4, 3, 4, 52] octic_representative 110 automorphism_(i,j,u) (1, 2, 4)
+PAIR [2, 4, 3, 4, 55] octic_representative 111 automorphism_(i,j,u) (1, 2, 10)
+PAIR [2, 4, 3, 4, 65] octic_representative 111 automorphism_(i,j,u) (2, 3, 4)
+PAIR [2, 4, 4, 4, 15] octic_representative 127 automorphism_(i,j,u) (1, 2, 10)
+PAIR [2, 4, 4, 4, 68] octic_representative 150 automorphism_(i,j,u) (1, 2, 4)
+PAIR [2, 4, 4, 4, 97] octic_representative 127 automorphism_(i,j,u) (1, 2, 1)
+PAIR [2, 4, 5, 4, 9] octic_representative 178 automorphism_(i,j,u) (1, 2, 4)
+PAIR [2, 4, 5, 4, 14] octic_representative 180 automorphism_(i,j,u) (1, 2, 4)
+PAIR [2, 4, 5, 4, 18] octic_representative 183 automorphism_(i,j,u) (1, 2, 4)
+PAIR [2, 4, 5, 4, 19] octic_representative 183 automorphism_(i,j,u) (3, 1, 1)
+PAIR [2, 4, 5, 4, 21] octic_representative 185 automorphism_(i,j,u) (1, 2, 4)
+PAIR [2, 4, 5, 4, 22] octic_representative 185 automorphism_(i,j,u) (1, 2, 1)
+PAIR [2, 4, 5, 4, 25] octic_representative 187 automorphism_(i,j,u) (1, 2, 4)
+PAIR [2, 4, 5, 4, 34] octic_representative 191 automorphism_(i,j,u) (1, 2, 4)
+PAIR [2, 4, 5, 4, 38] octic_representative 193 automorphism_(i,j,u) (1, 2, 4)
+PAIR [2, 4, 5, 4, 40] octic_representative 180 automorphism_(i,j,u) (3, 1, 2)
+PAIR [2, 4, 5, 4, 58] octic_representative 200 automorphism_(i,j,u) (1, 2, 4)
+PAIR [2, 4, 5, 4, 60] octic_representative 201 automorphism_(i,j,u) (1, 2, 4)
+PAIR [2, 4, 5, 4, 64] octic_representative 191 automorphism_(i,j,u) (1, 3, 2)
+PAIR [2, 4, 5, 4, 80] octic_representative 200 automorphism_(i,j,u) (2, 1, 1)
+PAIR [2, 4, 5, 4, 92] octic_representative 201 automorphism_(i,j,u) (3, 2, 2)
+PAIR [2, 4, 5, 4, 95] octic_representative 187 automorphism_(i,j,u) (3, 1, 4)
+PAIR [2, 4, 5, 4, 119] octic_representative 225 automorphism_(i,j,u) (1, 2, 4)
+PAIR [2, 4, 5, 4, 122] octic_representative 228 automorphism_(i,j,u) (1, 2, 4)
+OCTIC_REPRESENTATIVES 18 [56, 57, 97, 110, 111, 127, 150, 178, 180, 183, 185, 187, 191, 193, 200, 201, 225, 228]
+H_FIXES 193 [2, 4, 5, 4, 38] swaps_the_two_points True
+C242_OCTIC_GENUS31_MATCH_PASS pairs=28 representatives=18 h_fixed=[193]
