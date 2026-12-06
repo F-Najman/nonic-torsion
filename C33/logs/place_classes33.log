@@ -1,0 +1,7 @@
+CUSP_GENERATORS 17 all_with_first_coordinate_divisible_by_3 True
+CUSPIDAL_DEGREE9 total 146260 in_H 144250 in_H_and_not_reduction_of_rational 0
+PLACES_BY_DEGREE_5_TO_9 [2, 20, 30, 25, 50]
+PLACES_IN_H_BY_DEGREE_5_TO_9 [0, 0, 10, 5, 20]
+KNOWN_SEPTIC_MATCH True KNOWN_OCTIC_MATCH True KNOWN_NONIC_AMONG_THE_20 True
+FURTHER_NONIC_POINTS 10 equal_to_the_classes_of_the_ten_C_i True
+C33_PLACE_CLASSES_PASS in_H=[0, 0, 10, 5, 20] known=[10, 5, 10] further=10
